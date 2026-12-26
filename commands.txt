@@ -1,0 +1,24 @@
+We can get vagrant box or images from vagrant cloud and use the image name in our below command
+
+vagrant init eurolinux-vagrant/centos-stream-9 --box-version 9.0.48  -- Command to initialize a centos vagrantfile in the current directory
+vagrant init ubuntu/jammy64 --box-version 20241002.0.0     -- Command to initialize a ubuntu vagrantfile in the current directory
+cat Vagrantfile    -- Command to check the content of vagrantfile
+
+vagrant up     -- Command to bring up the vagrant vm for the first time
+
+vagrant ssh
+vagrant halt
+vagrant reload
+vagrant destroy
+vagrant global-status --prune
+
+vi /etc/hostname          -- command to add desired hostname entry in the hostfile
+ hostname ubuntu       -- set the hostname mentioned in the hostname file
+relogin    -- relogin to make the changes effective
+
+uncomment 'config.vm.network "public_network"' in Vagrantfile   -- this assigns a public ip to the vagrant vm set by the bridged adapter connected to our wifi
+uncomment  ' config.vm.network "private_network", ip: "192.168.33.10"'     -- this sets a private ip to the vagrant vm which we can use to ssh only from our laptop
+
+vagrant box list --- command to check the available boxes present in the machine
+
+vagrant global-status
